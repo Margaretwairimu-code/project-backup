@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell an Item | Biashara Campus</title>
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bq-light">
+    <!-- Navigation  Bar-->
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <!-- Brand/logo -->
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">Biashara <span class="text-warning">Campus</span> </a>
+            <!-- Toggler/collapsibe Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Navigaton Links & Button -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="category.html?category=all">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sell.html">Sell an Item</a>
+                    </li>
+                </ul>
+                <a href="index.html#getStartedModal" class="btn btn-warning fw-bold rounded-pill">Get Started
+                    <i class="bi bi-arrow-right-circle-fill ms-1"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sell an Item | Biashara Campus</title>
+        <link href="https://jsdelivr.net" rel="stylesheet" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body class="bg-light">
+        <!DOCTYPE html>
+        <html lang="en">
+
+        <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Sell an Item | Biashara Campus</title>
+            <!-- Bootstrap CSS -->
+            <link href="https://jsdelivr.net" rel="stylesheet" />
+            <link rel="stylesheet" href="style.css" />
+        </head>
+
+        <body class="bg-light">
+            <div class="container py-4">
+                <h1 class="fw-bold mb-1">Sell an Item</h1>
+                <p class="text-muted mb-4">List an item for fellow students around campus.</p>
+
+                <!-- Required Field Error Alert (Hidden until someone skips a field) -->
+                <div id="form-error-alert" class="alert alert-danger d-none" role="alert">
+                    <strong>Required:</strong> Please fill in all highlighted fields and add a clear photo before
+                    posting your item.
+                </div>
+
+                <div class="row g-4">
+                    <!-- Left Column: Seller Form -->
+                    <div class="col-lg-7">
+                        <form id="sell-form" class="card p-4 shadow-sm" novalidate>
+                            <div class="mb-3">
+                                <label for="item-title" class="form-label fw-semibold">Item Name *</label>
+                                <input type="text" id="item-title" class="form-control"
+                                    placeholder="e.g., Scientific Calculator" required />
+                                <div class="invalid-feedback">Please enter the item name.</div>
+                            </div>
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-sm-6">
+                                    <label for="item-category" class="form-label fw-semibold">Category *</label>
+                                    <select id="item-category" class="form-select" required>
+                                        <option value="" selected disabled>Choose a category</option>
+                                        <option value="electronics">Electronics</option>
+                                        <option value="books">Books &amp; Study Materials</option>
+                                        <option value="fashion">Fashion</option>
+                                        <option value="room">Room</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please choose a category.</div>
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <label for="item-price" class="form-label fw-semibold">Price (KSH) *</label>
+                                    <input type="number" id="item-price" class="form-control" placeholder="e.g., 850"
+                                        min="1" required />
+                                    <div class="invalid-feedback">Please enter a price in KSH.</div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="item-condition" class="form-label fw-semibold">Condition / Price Note
+                                    *</label>
+                                <select id="item-condition" class="form-select" required>
+                                    <option value="Negotiable">Negotiable</option>
+                                    <option value="Fixed Price">Fixed Price</option>
+                                    <option value="Like New">Like New</option>
+                                    <option value="Good Condition">Good Condition</option>
+                                </select>
+                            </div>
+
+                            <!-- Clear Photo Instruction Alert + Separate Take Photo & Upload Buttons -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Item Photo *</label>
+                                <div class="alert alert-info py-2 px-3 small mb-2">
+                                    <strong>Photo Tip:</strong> Take a clear, well-lit photo showing the actual item so
+                                    buyers can inspect its condition easily.
+                                </div>
+                                <div class="d-flex flex-wrap gap-2 mb-2">
+                                    <button type="button" class="btn btn-dark btn-sm"
+                                        onclick="document.getElementById('item-camera').click()">
+                                        Take Live Photo
+                                    </button>
+                                    <button type="button" class="btn btn-outline-dark btn-sm"
+                                        onclick="document.getElementById('item-photo').click()">
+                                        Upload Photo
+                                    </button>
+                                </div>
+                                <input type="file" id="item-camera" class="d-none" accept="image/*"
+                                    capture="environment" />
+                                <input type="file" id="item-photo" class="d-none" accept="image/*" />
+                                <div id="photo-status" class="form-text">No photo selected yet.</div>
+                                <div id="photo-error" class="text-danger small fw-semibold d-none">Required: Please take
+                                    or upload a clear photo of your item.</div>
+                            </div>
+
+                            <!-- Separate Description Field -->
+                            <div class="mb-3">
+                                <label for="item-description" class="form-label fw-semibold">Description *</label>
+                                <textarea id="item-description" rows="2" class="form-control"
+                                    placeholder="Share key details, age, or condition of the item..."
+                                    required></textarea>
+                                <div class="invalid-feedback">Please enter a short description.</div>
+                            </div>
+
+                            <!-- Separate Campus Meetup Spot Field -->
+                            <div class="mb-3">
+                                <label for="item-meetup" class="form-label fw-semibold">Campus Meetup Spot *</label>
+                                <input type="text" id="item-meetup" class="form-control"
+                                    placeholder="e.g., Gate A, Student Center, Main Library, or Hall 6" required />
+                                <div class="invalid-feedback">Please enter a safe campus meetup spot.</div>
+                            </div>
+
+                            <!-- WhatsApp Number -->
+                            <div class="mb-4">
+                                <label for="item-whatsapp" class="form-label fw-semibold">Your WhatsApp Number *</label>
+                                <input type="tel" id="item-whatsapp" class="form-control"
+                                    placeholder="e.g., 254712345678" required />
+                                <div class="invalid-feedback">Please enter your WhatsApp number.</div>
+                            </div>
+
+                            <button type="submit" class="btn btn-warning fw-bold w-100 py-2">Post Item</button>
+                        </form>
+                    </div>
+
+                    <!-- Right Column: Live Listing Preview -->
+                    <div class="col-lg-5">
+                        <div class="card p-4 shadow-drop-2-center">
+                            <span class="badge bg-dark mb-2 align-self-start">Live Listing Preview</span>
+                            <img id="preview-image" src="https://placehold.co" alt="Item preview"
+                                class="img-fluid rounded mb-3 w-100" style="height: 210px; object-fit: cover;" />
+                            <h5 id="preview-title" class="fw-bold mb-1">Your Item Name</h5>
+                            <p class="fw-bold mb-2">
+                                <span id="preview-price">KSH 0</span> · <span id="preview-condition"
+                                    class="fw-normal">Negotiable</span>
+                            </p>
+                            <p id="preview-description" class="text-muted small mb-2">Your item description will appear
+                                here as you type.</p>
+                            <p class="small fw-semibold text-primary mb-0">Meetup Spot: <span id="preview-meetup"
+                                    class="fw-normal text-dark">Not set yet</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest compiled JavaScript -->
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+            <script src="script.js"></script>
+        </body>
+
+        </html>

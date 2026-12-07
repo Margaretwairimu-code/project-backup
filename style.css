@@ -1,0 +1,403 @@
+:root {
+    --bg-cream: #fdf8f3;
+    --espresso: #2c1810;
+    --amber: #9a3412;
+    --gold: #d97706;
+    --gold-light: #fbbf24;
+    --text-dark: #291d18;
+    --text-muted: #6b5b53;
+    --border-warm: #eadfd5;
+
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--espresso);
+    padding: 1.35rem;
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    letter-spacing: 1px;
+}
+
+.navbar-brand .text-warning,
+.tagline .text-warning {
+    color: var(--gold-light) !important;
+}
+
+.nav-link:hover {
+    color: var(--gold-light) !important;
+}
+
+.login-btn {
+    border-radius: 999px;
+    padding: 6px 18px;
+    font-weight: 600;
+    margin-left: 12px;
+}
+
+.login-btn:hover {
+    background-color: var(--gold-light);
+    border-color: var(--gold-light);
+    color: var(--espresso);
+}
+
+/* Warm gradient hero */
+.hero-section {
+    background: linear-gradient(135deg, var(--espresso), var(--amber));
+    color: #fdf8f3;
+    text-align: center;
+    padding: 72px 20px;
+    border-radius: 0 0 24px 24px;
+}
+
+.tagline {
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.hero-section .lead {
+    font-size: 1.15rem;
+    color: #f3e8d8;
+    margin-bottom: 8px;
+}
+
+.hero-description {
+    max-width: 580px;
+    margin: 0 auto 28px;
+    color: #e7dcd3;
+}
+
+.hero-button {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 11px 24px;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.primary-btn {
+    background-color: var(--gold);
+    color: #ffffff;
+    white-space: nowrap;
+
+}
+
+.primary-btn:hover {
+    background-color: #b45309;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    color: #fdf8f3;
+    border: 2px solid #fdf8f3;
+    white-space: nowrap;
+}
+
+.secondary-btn:hover {
+    background-color: #fdf8f3;
+    color: var(--espresso);
+    transform: translateY(-2px);
+}
+
+/* SECTIONS, CATEGORIES & PRODUCTS */
+.categories-section,
+.products-section {
+    padding: 48px 0;
+}
+
+.section-title {
+    font-weight: 800;
+    color: var(--espresso);
+    margin-bottom: 6px;
+}
+
+/* Category Boxes & Product Cards */
+.info-box,
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-warm);
+    border-radius: 14px;
+    padding: 18px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 14px rgba(44, 24, 16, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-box h3,
+.product-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--espresso);
+    margin-bottom: 8px;
+}
+
+.info-box p,
+.product-description {
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    margin-bottom: 14px;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.product-price {
+    font-weight: 800;
+    color: var(--amber);
+    font-size: 1.05rem;
+    margin-bottom: 14px;
+}
+
+/* Override Bootstrap's blue .btn-primary to match Warm Gold */
+.btn-primary {
+    margin-top: auto;
+    background-color: var(--gold) !important;
+    border-color: var(--gold) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-primary:hover {
+    background-color: #b45309 !important;
+    border-color: #b45309 !important;
+    transform: translateY(-1px);
+}
+
+/* SELL SECTION & FOOTER */
+.sell-section {
+    background-color: #f5ebe0;
+    border-top: 1px solid var(--border-warm);
+    border-bottom: 1px solid var(--border-warm);
+    text-align: center;
+    padding: 52px 20px;
+}
+
+.sell-section h2 {
+    font-weight: 800;
+    color: var(--espresso);
+    margin-bottom: 10px;
+}
+
+.sell-section p {
+    color: var(--text-muted);
+    max-width: 520px;
+    margin: 0 auto 20px;
+}
+
+footer {
+    background-color: var(--espresso);
+    color: #e7dcd3;
+    text-align: center;
+    padding: 32px 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: var(--gold-light);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/*  TABLET & MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .tagline {
+        font-size: 1.85rem;
+    }
+
+    .product-image {
+        height: 175px;
+    }
+
+    .login-btn {
+        margin-left: 0;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 48px 16px;
+    }
+
+    .tagline {
+        font-size: 1.5rem;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+    }
+
+    .product-image {
+        height: 195px;
+    }
+}
+
+/* SHADOW ANIMATIONS */
+.shadow-drop-2-center {
+    -webkit-animation: shadow-drop-2-center 0.4s cubic-bezier(0.250, 0.460, 0.450, 0.940);
+    animation: shadow-drop-2-center 0.4s cubic-bezier(0.250, 0.460, 0.450, 0.940);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.shadow-drop-2-center:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 22px rgba(255, 255, 255, 0.85), 0 14px 24px rgba(0, 0, 0, 0.55);
+}
+
+.shadow-drop-2-center:active {
+    transform: scale(1.04);
+}
+
+
+
+/* animation shadow-drop-2-center */
+@-webkit-keyframes shadow-drop-2-center {
+    0% {
+        -webkit-transform: translateZ(0);
+        transform: translateZ(0);
+        -webkit-box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+
+    100% {
+        -webkit-transform: translateZ(50px);
+        transform: translateZ(50px);
+        -webkit-box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.35);
+        box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.35);
+    }
+}
+
+/*  GET STARTED / INTERACTIVE GUIDE, TRANSITION 1: Bottom-right Ball Bounce*/
+@keyframes ballBounceBottomRight {
+    0% {
+        opacity: 0;
+        transform: translate(65px, 65px) scale(0.35);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translate(-6px, -6px) scale(1.06);
+    }
+
+    82% {
+        transform: translate(2px, 2px) scale(0.98);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+.anim-ball-bounce {
+    animation: ballBounceBottomRight 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* TRANSITION 2: Shutter-out Horizontal */
+@keyframes shutterOutHorizontal {
+    0% {
+        opacity: 0;
+        transform: scaleX(0.05);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scaleX(1.03);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scaleX(1);
+    }
+}
+
+.anim-shutter-horizontal {
+    transform-origin: center;
+    animation: shutterOutHorizontal 0.45s cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+/* Left Visual Box — Matched to Warm Cream & Espresso */
+.flashcard-visual-box {
+    background: linear-gradient(135deg, var(--espresso-dark) 0%, #5c2d16 55%, var(--amber-rich) 100%);
+    color: var(--bg-cream);
+    border: 1px solid var(--border-warm);
+    border-radius: 18px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 12px 26px rgba(44, 24, 16, 0.2);
+}
+
+.flashcard-visual-box i {
+    color: #fbbf24;
+}
+
+/* Progress Dots */
+.step-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--border-warm);
+    transition: all 0.25s ease;
+}
+
+.step-dot.active {
+    width: 26px;
+    border-radius: 10px;
+    background-color: var(--terracotta-gold);
+}
